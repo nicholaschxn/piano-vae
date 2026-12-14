@@ -14,10 +14,14 @@ dependencies = [
     "auraloss>=0.4",
     "numpy",
     "tqdm",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "pretty_midi",
+    "umap-learn",
 ]
 
-[project.optional-dependencies]
-analysis = ["pandas", "scipy", "scikit-learn", "matplotlib", "pretty_midi", "umap-learn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
