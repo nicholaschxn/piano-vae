@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pianocodec"
+version = "0.1.0"
+description = "Neural audio codec with residual vector quantization for solo piano, plus codebook interpretability analysis"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "torchaudio>=2.1",
+    "vector-quantize-pytorch>=1.14",
+    "auraloss>=0.4",
+    "numpy",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+analysis = ["pandas", "scipy", "scikit-learn", "matplotlib", "pretty_midi", "umap-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

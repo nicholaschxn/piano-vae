@@ -1,0 +1,13 @@
+torch>=2.1
+torchaudio>=2.1
+vector-quantize-pytorch>=1.14
+auraloss>=0.4
+numpy
+tqdm
+# analysis
+pandas
+scipy
+scikit-learn
+matplotlib
+pretty_midi
+umap-learn

@@ -1,0 +1,26 @@
+# data and model artifacts
+data/
+checkpoints/
+results/
+*.pt
+*.pth
+*.wav
+*.mp3
+*.opus
+*.midi
+*.mid
+*.tar
+*.zip
+*.pkl
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+build/
+
+# notebooks / editors
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
