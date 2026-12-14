@@ -1,4 +1,7 @@
-# Discrete Neural Representation Learning for Piano Audio (TTIC 31120, Spring 2026)
+# Discrete Neural Representation Learning for Piano Audio
+
+*TTIC 31220 (Spring 2026)*
+
 
 Python code for training a neural audio codec (convolutional variational autoencoder with residual vector quantization) on MAESTRO and analyzing what the learned codebooks encode using MAESTRO's aligned MIDI; paper linked <a href="https://nicholaschxn.github.io/assets/pdfs/vae-paper.pdf" target="_blank">here</a>.
 
