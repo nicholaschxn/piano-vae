@@ -1,6 +1,6 @@
 # Piano Codec with RVQ-VAE
 
-This project contains Python code for training a neural audio codec (convolutional variational autoencoder with residual vector quantization) on MAESTRO and analyzing what the learned codebooks encode using MAESTRO's aligned MIDI. Paper linked <a href="https://nicholaschxn.github.io/assets/pdfs/vae-paper.pdf" target="_blank">here</a>.
+Python code for training a neural audio codec (convolutional variational autoencoder with residual vector quantization) on MAESTRO and analyzing what the learned codebooks encode using MAESTRO's aligned MIDI; paper linked <a href="https://nicholaschxn.github.io/assets/pdfs/vae-paper.pdf" target="_blank">here</a>.
 
 ## Codebase Structure
 
